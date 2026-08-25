@@ -25,5 +25,8 @@ indent_size = 2
 [*.md]
 trim_trailing_whitespace = false
 
+[*.conf]
+indent_size = 4
+
 [Makefile]
 indent_style = tab
